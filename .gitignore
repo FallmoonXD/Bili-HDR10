@@ -1,0 +1,33 @@
+# Local Android / Gradle state
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+.work/
+.cxx/
+.externalNativeBuild/
+captures/
+__pycache__/
+*.py[co]
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Keep release artifacts, signing materials and local diagnostics out of Git
+dist/
+*.apk
+*.aab
+*.idsig
+*.apks
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.log
+*.zip
+signing.properties
+.env*

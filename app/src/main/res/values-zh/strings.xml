@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">哔哩 HDR10</string>
+    <string name="description">在哔哩哔哩中将杜比视界 Profile 8.4 的 HLG 基础层实时转换为 10 位 HDR10 输出。</string>
+</resources>

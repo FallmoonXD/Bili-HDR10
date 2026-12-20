@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bili HDR10</string>
+    <string name="description">Render compatible Dolby Vision Profile 8.4 video in Bilibili as 10-bit HDR10 using the HLG base layer.</string>
+</resources>

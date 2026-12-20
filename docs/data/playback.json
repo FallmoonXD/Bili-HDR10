@@ -1,0 +1,122 @@
+{
+  "device": "Galaxy S25 Ultra (SM-S9380)",
+  "os": "Android 16, One UI 8.5",
+  "player": "9.22.0 (9220300)",
+  "framework": "LSPosed 2.2.3 (7982), API 102",
+  "capture_build": "Local 1.0.0, before public package rename",
+  "source_video_id": 113898824998659,
+  "track": {
+    "codec_name": "hevc",
+    "profile": "Main 10",
+    "codec_tag_string": "hvc1",
+    "width": 3840,
+    "height": 2160,
+    "pix_fmt": "yuv420p10le",
+    "color_range": "tv",
+    "color_space": "bt2020nc",
+    "color_transfer": "arib-std-b67",
+    "color_primaries": "bt2020",
+    "r_frame_rate": "2997/100",
+    "dolby_vision": {
+      "side_data_type": "DOVI configuration record",
+      "dv_version_major": 1,
+      "dv_version_minor": 0,
+      "dv_profile": 8,
+      "dv_level": 7,
+      "rpu_present_flag": 1,
+      "el_present_flag": 0,
+      "bl_present_flag": 1,
+      "dv_bl_signal_compatibility_id": 4
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "fullscreen-dv",
+      "display_hdr": true,
+      "hbm": "hdr",
+      "decoder": "c2.qti.hevc.decoder.low_latency",
+      "video_surface": {
+        "format": "RGBA_1010102_UBWC",
+        "dataspace": "0x09c60000",
+        "samples": 63,
+        "fps": 30.04,
+        "median_ms": 33.292,
+        "max_ms": 33.297
+      },
+      "overlay_surface": {
+        "format": "RGBA_8888_UBWC",
+        "dataspace": "0x08810000",
+        "samples": 126,
+        "fps": 60.07,
+        "median_ms": 16.646,
+        "max_ms": 16.649
+      }
+    },
+    {
+      "scenario": "4k-sdr",
+      "display_hdr": false,
+      "hbm": "off",
+      "decoder": "c2.qti.av1.decoder",
+      "video_surface": {
+        "format": "RGBA_8888_UBWC",
+        "dataspace": "0x08810000",
+        "samples": 60,
+        "fps": 29.66,
+        "median_ms": 33.295,
+        "max_ms": 58.255
+      },
+      "overlay_surface": {
+        "format": "RGBA_8888_UBWC",
+        "dataspace": "0x08810000",
+        "samples": 126,
+        "fps": 61.3,
+        "median_ms": 16.647,
+        "max_ms": 16.651
+      }
+    },
+    {
+      "scenario": "return-to-dv",
+      "display_hdr": true,
+      "hbm": "hdr",
+      "decoder": "c2.qti.hevc.decoder.low_latency",
+      "video_surface": {
+        "format": "RGBA_1010102_UBWC",
+        "dataspace": "0x09c60000",
+        "samples": 63,
+        "fps": 30.03,
+        "median_ms": 33.296,
+        "max_ms": 33.298
+      },
+      "overlay_surface": {
+        "format": "RGBA_8888_UBWC",
+        "dataspace": "0x08810000",
+        "samples": 126,
+        "fps": 60.07,
+        "median_ms": 16.648,
+        "max_ms": 16.649
+      }
+    },
+    {
+      "scenario": "resume-after-seek",
+      "display_hdr": true,
+      "hbm": "hdr",
+      "decoder": "c2.qti.hevc.decoder.low_latency",
+      "video_surface": {
+        "format": "RGBA_1010102_UBWC",
+        "dataspace": "0x09c60000",
+        "samples": 64,
+        "fps": 30.04,
+        "median_ms": 33.293,
+        "max_ms": 33.295
+      },
+      "overlay_surface": {
+        "format": "RGBA_8888_UBWC",
+        "dataspace": "0x08810000",
+        "samples": 127,
+        "fps": 60.07,
+        "median_ms": 16.647,
+        "max_ms": 16.648
+      }
+    }
+  ]
+}
