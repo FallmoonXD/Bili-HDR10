@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="468" viewBox="0 0 1600 468" role="img" aria-labelledby="title desc">
   <title id="title">Bili HDR10</title>
-  <desc id="desc">A prism splits a light beam into three waves. HLG to PQ conversion for Bilibili on Android, with BT.2020 color and 10-bit output.</desc>
+  <desc id="desc">A white screen, play button and spark on a pink icon. HLG to PQ conversion for Bilibili on Android with 10-bit BT.2020 output.</desc>
   <defs>
     <linearGradient id="ink" x2="1" y2=".45">
       <stop stop-color="#090f22"/><stop offset=".42" stop-color="#0b1025"/><stop offset=".78" stop-color="#131735"/><stop offset="1" stop-color="#0c1229"/>
     </linearGradient>
     <linearGradient id="iridescent" gradientUnits="userSpaceOnUse" x1="344" y1="171" x2="765" y2="310">
-      <stop stop-color="#8cfff7"/><stop offset=".37" stop-color="#93c6ff"/><stop offset=".71" stop-color="#c3a3ff"/><stop offset="1" stop-color="#ffabd5"/>
+      <stop stop-color="#ffb5d2"/><stop offset=".62" stop-color="#ff719e"/><stop offset="1" stop-color="#ff4b87"/>
     </linearGradient>
     <linearGradient id="beam">
       <stop stop-color="#407dff" stop-opacity="0"/><stop offset=".55" stop-color="#7de8fe" stop-opacity=".5"/><stop offset="1" stop-color="#e1faff"/>
     </linearGradient>
-    <linearGradient id="teal" x2=".35" y2="1"><stop stop-color="#e9ffff"/><stop offset=".4" stop-color="#7efcf6"/><stop offset="1" stop-color="#17dbed"/></linearGradient>
-    <linearGradient id="violet" x2=".7" y2="1"><stop stop-color="#8084ff"/><stop offset=".54" stop-color="#986cff"/><stop offset="1" stop-color="#b7acff"/></linearGradient>
-    <linearGradient id="rose" x2=".65" y2="1"><stop stop-color="#ffadde"/><stop offset="1" stop-color="#ff508c"/></linearGradient>
+    <linearGradient id="iconPink" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ff6699"/><stop offset=".5" stop-color="#ff4e87"/><stop offset="1" stop-color="#ff3675"/>
+    </linearGradient>
     <radialGradient id="cool"><stop stop-color="#3853e4" stop-opacity=".54"/><stop offset="1" stop-color="#242d82" stop-opacity="0"/></radialGradient>
     <radialGradient id="aqua"><stop stop-color="#04bcb9" stop-opacity=".38"/><stop offset="1" stop-color="#0085a1" stop-opacity="0"/></radialGradient>
     <radialGradient id="pink"><stop stop-color="#db3689" stop-opacity=".44"/><stop offset="1" stop-color="#ac2d73" stop-opacity="0"/></radialGradient>
@@ -261,25 +261,25 @@
       <path opacity="0.22" stroke-width="1.7" d="M1135 235 C1280 260.6 1305 366.1 1424 278.8 S1592 493.9 1682 480.7"/>
       <path opacity="0.22" stroke-width="1" d="M1135 235 C1280 261.0 1305 368.0 1424 280.5 S1592 497.0 1682 486.0"/>
       <path stroke="#f3f8ff" stroke-width="2.3" opacity=".78" d="M1135 235 C1280 252.0 1305 322.0 1424 238.0 S1592 422.0 1682 356.0"/></g>
-    <g transform="translate(807.3,-65) scale(5.5)">
-      <path fill="#181835" d="M34 34Q34 26 41 30L77 50Q84 54 77 58L42 78Q34 82 34 74Z"/>
-      <path fill="url(#teal)" d="M34 34Q34 26 41 30L63 42L53 48L34 59Z"/>
-      <path fill="url(#violet)" d="M34 60L44 54L63 65L42 78Q34 82 34 74Z"/>
-      <path fill="url(#rose)" d="M45 53.5L64 42.5L77 50Q84 54 77 58L64.5 65L54 59L63 54L55 49.5L46.8 54.6Z"/>
-      <path fill="#fffffc" d="M44.5 54L54.4 48.3L64.3 54L54.4 59.7Z"/>
-      <path fill="#ffe1b4" d="M71 28Q72 35 78 36Q72 37 71 44Q70 37 64 36Q70 35 71 28Z"/>
+    <g transform="translate(963 88) scale(6)">
+      <path fill="url(#iconPink)" d="M13,2H35Q46,2 46,13V35Q46,46 35,46H13Q2,46 2,35V13Q2,2 13,2Z"/>
+      <g fill="#fff">
+        <path d="M26,11H13Q10,11 10,14V34Q10,37 13,37H35Q38,37 38,34V22C38,20 35,20 35,22V34H13V14H26C28,14 28,11 26,11Z"/>
+        <path d="M20,17L31,24L20,31Z"/>
+        <path d="M36,5L37.8,10.2L43,12L37.8,13.8L36,19L34.2,13.8L29,12L34.2,10.2Z"/>
+      </g>
     </g>
     <g fill="#c8f5ff"><use href="#spark" transform="translate(899 131) scale(.95)"/><use href="#spark" transform="translate(1390 374) scale(.7)"/><use href="#spark" transform="translate(836 351) scale(.48)"/></g>
     <g font-family="Arial,Helvetica,sans-serif">
       <g transform="translate(94 96)" fill="#b9c8e6" font-size="22" font-weight="bold" letter-spacing="5">
-        <path fill="#5cf5e7" d="M1-14H8V1H1ZM14-18H21V1H14ZM27-11H34V1H27Z"/>
+        <path fill="#ff80ac" d="M1-14H8V1H1ZM14-18H21V1H14ZM27-11H34V1H27Z"/>
         <text x="57" y="0">LSPOSED</text>
         <circle cx="234" cy="-8" r="3" opacity=".65"/>
         <text x="266" y="0">ANDROID</text>
       </g>
       <text x="86" y="269" font-weight="bold" font-size="126" letter-spacing="-6" fill="#f9fbff">Bili <tspan fill="url(#iridescent)">HDR10</tspan></text>
       <g fill="#c5d2ef" font-family="Consolas, 'Liberation Mono', monospace" font-size="32" letter-spacing="1">
-        <text x="95" y="368">HLG</text><path fill="none" stroke="#8deee7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M175 357H224M213 346L224 357L213 368"/>
+        <text x="95" y="368">HLG</text><path fill="none" stroke="#ff93b6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M175 357H224M213 346L224 357L213 368"/>
         <text x="242" y="368">PQ</text><circle cx="317" cy="357" r="3.5" opacity=".56"/><text x="354" y="368">BT.2020</text><circle cx="532" cy="357" r="3.5" opacity=".56"/><text x="572" y="368">10-bit</text>
       </g>
     </g>

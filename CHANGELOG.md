@@ -1,5 +1,10 @@
 # 更新记录
 
+## [1.0.1](https://github.com/FallmoonXD/Bili-HDR10/releases/tag/v1.0.1)
+
+- 换用粉色渐变底和白色屏幕、播放键、星芒图标。自适应图标和单色主题共用同一套轮廓。
+- 同步更新项目封面。视频转换逻辑、适配范围和 LSPosed 作用域保持不变。
+
 ## [1.0.0](https://github.com/FallmoonXD/Bili-HDR10/releases/tag/v1.0.0)
 
 首个公开版本。

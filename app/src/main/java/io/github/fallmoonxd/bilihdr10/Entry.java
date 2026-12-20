@@ -86,7 +86,7 @@ public final class Entry extends XposedModule {
         try {
             bind(p.getClassLoader());
             ready = true;
-            Log.i(TAG, "installed render adapter v1.0.0 for " + PACKAGE);
+            Log.i(TAG, "installed render adapter v1.0.1 for " + PACKAGE);
         } catch (ReflectiveOperationException | RuntimeException | LinkageError ex) {
             Log.e(TAG, "unsupported player: left unchanged", ex);
         }
