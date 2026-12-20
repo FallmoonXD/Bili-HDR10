@@ -5,6 +5,8 @@
 *.svg text eol=lf
 *.gradle.kts text eol=lf
 *.properties text eol=lf
+*.json text eol=lf
+app/src/main/resources/META-INF/xposed/* text eol=lf
 *.py text eol=lf
 gradlew text eol=lf
 *.bat text eol=crlf

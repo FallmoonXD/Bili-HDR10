@@ -30,6 +30,8 @@
 
 将密钥放在仓库外。不要将密码写入 Gradle 文件或提交到 Git。配置好后运行 `./gradlew :app:assembleRelease :app:lintRelease`。
 
+使用 `python verify/check_apk.py 路径/文件.apk` 核对 APK 内的 Xposed 入口、API 版本和静态作用域。该脚本只需 Python 标准库。签名需另用 Android Build Tools 的 `apksigner verify --print-certs` 检查。
+
 ## 观察真实播放图层
 
 连接已授权 USB 调试的手机，在前台播放兼容视频。需要 Python 3 和已在 PATH 中的 ADB。脚本只读取图层、解码器、版本与模块日志，不执行点击或修改配置。
